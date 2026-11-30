@@ -1,0 +1,15 @@
+venv/
+node_modules/
+output/*.mp4
+output/*.wav
+output/*.mp3
+*.log
+.env
+scripts/client_secrets.json
+scripts/token.json
+scripts/history.json
+__pycache__/
+.DS_Store
+dist/
+build/
+.remotion/
